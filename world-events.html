@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Events — Tom Shank's OSU Time Capsule</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .year-section { margin-bottom: 3rem; }
+    .year-header {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 3px solid var(--osu-orange);
+      padding-bottom: 0.75rem;
+    }
+    .year-header h3 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      color: var(--osu-orange);
+      margin-bottom: 0;
+    }
+    .year-context {
+      font-family: 'Press Start 2P', monospace;
+      font-size: clamp(0.55rem, 1.5vw, 0.65rem);
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .event-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    .event-card {
+      background: #fff;
+      border-radius: var(--radius-sm);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
+      border-left: 3px solid var(--osu-orange);
+    }
+    .event-card h4 { font-size: 0.95rem; margin-bottom: 0.35rem; }
+    .event-card p { font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0; }
+    .event-spotlight {
+      background: linear-gradient(135deg, #1a1008, var(--osu-black));
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      color: var(--text-light);
+      margin: 1.5rem 0;
+      border: 1px solid var(--osu-orange);
+    }
+    .event-spotlight h4 { color: var(--osu-orange); font-size: 1.2rem; margin-bottom: 0.5rem; }
+    .event-spotlight p { color: rgba(255,255,255,0.85); }
+    .gap-section {
+      background: var(--cream-dark);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      margin: 2rem 0;
+      border-left: 4px solid var(--osu-orange);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Tom's OSU Time Capsule</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="basketball.html">Basketball</a></li>
+        <li><a href="hank-iba.html">Hank Iba</a></li>
+        <li><a href="wrestling.html">Wrestling</a></li>
+        <li><a href="football.html">Football</a></li>
+        <li><a href="stillwater.html">Stillwater</a></li>
+        <li><a href="world-events.html">World Events</a></li>
+        <li><a href="pop-culture.html">Pop Culture</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="pre-title">While You Were in Stillwater</p>
+      <h1>The <span class="orange">World</span></h1>
+      <p class="subtitle">From Vietnam to the Moon landing to Watergate &mdash; two eras of enormous change</p>
+    </div>
+  </header>
+
+  <!-- ========== ERA 1: UNDERGRAD ========== -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Era One: The Undergrad Years</h2>
+      <p class="section-subtitle">1965&ndash;1969 &mdash; The decade that changed everything</p>
+    </div>
+
+    <!-- 1965 -->
+    <div class="year-section">
+      <div class="year-header">
+        <h3>1965</h3>
+        <span class="year-context">Tom's Freshman Year</span>
+      </div>
+      <div class="event-grid">
+        <div class="event-card">
+          <h4>Vietnam Escalation</h4>
+          <p>First U.S. combat troops arrive in Vietnam (March). By year's end, 184,000 troops are deployed. The war that would define a generation has begun.</p>
+        </div>
+        <div class="event-card">
+          <h4>Voting Rights Act</h4>
+          <p>President Johnson signs the Voting Rights Act (August 6), prohibiting racial discrimination in voting. A landmark of the civil rights movement.</p>
+        </div>
+        <div class="event-card">
+          <h4>Watts Riots</h4>
+          <p>Six days of unrest in the Watts neighborhood of Los Angeles. 34 killed. The long, hot summers of the 1960s begin.</p>
+        </div>
+        <div class="event-card">
+          <h4>Malcolm X Assassinated</h4>
+          <p>Malcolm X is shot and killed at the Audubon Ballroom in New York City on February 21. He was 39 years old.</p>
+        </div>
+        <div class="event-card">
+          <h4>The Sound of Music</h4>
+          <p>The Sound of Music becomes the highest-grossing film of the year. The Beatles release Help! and Rubber Soul.</p>
+        </div>
+        <div class="event-card">
+          <h4>Medicare &amp; Medicaid</h4>
+          <p>President Johnson signs Medicare and Medicaid into law. The Great Society programs reshape American social policy.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1966 -->
+    <div class="year-section">
+      <div class="year-header">
+        <h3>1966</h3>
+        <span class="year-context">Tom's Sophomore Year</span>
+      </div>
+      <div class="event-grid">
+        <div class="event-card">
+          <h4>Vietnam Protests Grow</h4>
+          <p>Anti-war protests intensify across college campuses. By year's end, 385,000 U.S. troops are in Vietnam.</p>
+        </div>
+        <div class="event-card">
+          <h4>Miranda Rights</h4>
+          <p>The Supreme Court rules in Miranda v. Arizona that police must inform suspects of their rights. "You have the right to remain silent."</p>
+        </div>
+        <div class="event-card">
+          <h4>Star Trek Debuts</h4>
+          <p>Star Trek premieres on NBC (September 8). It will run only three seasons but become one of the most influential shows in television history.</p>
+        </div>
+        <div class="event-card">
+          <h4>Texas Western Wins NCAA</h4>
+          <p>Texas Western (now UTEP) wins the NCAA basketball championship with an all-Black starting lineup, defeating Adolph Rupp's all-white Kentucky team. Coach Don Haskins played under Hank Iba at OSU.</p>
+        </div>
+        <div class="event-card">
+          <h4>Black Panther Party</h4>
+          <p>Huey Newton and Bobby Seale found the Black Panther Party in Oakland, California.</p>
+        </div>
+        <div class="event-card">
+          <h4>The Beatles' Last Concert</h4>
+          <p>The Beatles play their last live concert at Candlestick Park in San Francisco on August 29.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1967 -->
+    <div class="year-section">
+      <div class="year-header">
+        <h3>1967</h3>
+        <span class="year-context">Tom's Junior Year</span>
+      </div>
+      <div class="event-grid">
+        <div class="event-card">
+          <h4>The Summer of Love</h4>
+          <p>100,000 young people descend on San Francisco's Haight-Ashbury. The counterculture movement reaches its peak.</p>
+        </div>
+        <div class="event-card">
+          <h4>Six-Day War</h4>
+          <p>Israel defeats Egypt, Jordan, and Syria in six days (June 5&ndash;10), reshaping the Middle East.</p>
+        </div>
+        <div class="event-card">
+          <h4>Thurgood Marshall</h4>
+          <p>Thurgood Marshall becomes the first Black justice on the United States Supreme Court.</p>
+        </div>
+        <div class="event-card">
+          <h4>Super Bowl I</h4>
+          <p>The first Super Bowl is played (January 15). The Green Bay Packers defeat the Kansas City Chiefs 35&ndash;10.</p>
+        </div>
+        <div class="event-card">
+          <h4>Detroit Riots</h4>
+          <p>Five days of unrest in Detroit. 43 killed. The National Guard deploys. One of the deadliest riots in U.S. history.</p>
+        </div>
+        <div class="event-card">
+          <h4>Monterey Pop Festival</h4>
+          <p>Jimi Hendrix, Janis Joplin, and The Who play the Monterey Pop Festival. The blueprint for Woodstock.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1968 -->
+    <div class="year-section">
+      <div class="year-header">
+        <h3>1968</h3>
+        <span class="year-context">Tom's Senior Year</span>
+      </div>
+
+      <div class="event-spotlight">
+        <h4>The Year Everything Changed</h4>
+        <p>
+          1968 is widely considered the most turbulent year in modern American history. Two assassinations.
+          A war. A presidential election. Riots. And Tom was a senior at OSU, watching it all unfold.
+        </p>
+      </div>
+
+      <div class="event-grid">
+        <div class="event-card">
+          <h4>MLK Assassinated</h4>
+          <p>Dr. Martin Luther King Jr. is shot and killed at the Lorraine Motel in Memphis on April 4. Riots erupt in over 100 cities. He was 39 years old.</p>
+        </div>
+        <div class="event-card">
+          <h4>RFK Assassinated</h4>
+          <p>Senator Robert F. Kennedy is shot at the Ambassador Hotel in Los Angeles on June 5 after winning the California primary. He dies the next day at age 42.</p>
+        </div>
+        <div class="event-card">
+          <h4>Tet Offensive</h4>
+          <p>North Vietnam launches a massive surprise offensive across South Vietnam (January 30). The turning point of the war. Public support for Vietnam collapses.</p>
+        </div>
+        <div class="event-card">
+          <h4>Chicago DNC Riots</h4>
+          <p>Police and anti-war protesters clash outside the Democratic National Convention. The violence is broadcast live on national television.</p>
+        </div>
+        <div class="event-card">
+          <h4>Nixon Elected</h4>
+          <p>Richard Nixon defeats Hubert Humphrey to become the 37th President. Tom was a Young Republican &mdash; this was a big night.</p>
+        </div>
+        <div class="event-card">
+          <h4>2001: A Space Odyssey</h4>
+          <p>Stanley Kubrick's 2001: A Space Odyssey premieres. One year before humans actually walk on the moon.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1969 -->
+    <div class="year-section" style="margin-bottom: 0;">
+      <div class="year-header">
+        <h3>1969</h3>
+        <span class="year-context">Tom Graduates &mdash; Undergrad</span>
+      </div>
+
+      <div class="event-spotlight">
+        <h4>&#127765; One Giant Leap</h4>
+        <p>
+          On July 20, 1969, Neil Armstrong and Buzz Aldrin walk on the Moon. An estimated 600 million
+          people worldwide watch the live broadcast. Tom, you graduated from OSU the same year
+          humanity first set foot on another world.
+        </p>
+      </div>
+
+      <div class="event-grid">
+        <div class="event-card">
+          <h4>Woodstock</h4>
+          <p>400,000 people gather at a farm in Bethel, New York for three days of peace, music, and mud (August 15&ndash;18). Hendrix, Joplin, The Who, Santana, and more.</p>
+        </div>
+        <div class="event-card">
+          <h4>Stonewall</h4>
+          <p>The Stonewall Riots in New York City (June 28) mark the beginning of the modern LGBTQ+ rights movement.</p>
+        </div>
+        <div class="event-card">
+          <h4>ARPANET</h4>
+          <p>The first message is sent over ARPANET on October 29 &mdash; the network that would eventually become the internet. The message was "LO" (it crashed after two letters).</p>
+        </div>
+        <div class="event-card">
+          <h4>Chappaquiddick</h4>
+          <p>Senator Ted Kennedy's car goes off a bridge on Chappaquiddick Island. Mary Jo Kopechne drowns. Kennedy's presidential ambitions are effectively ended.</p>
+        </div>
+        <div class="event-card">
+          <h4>Manson Murders</h4>
+          <p>Charles Manson's followers commit a series of murders in Los Angeles, including actress Sharon Tate. The Summer of Love's dark epilogue.</p>
+        </div>
+        <div class="event-card">
+          <h4>Miracle Mets</h4>
+          <p>The New York Mets, a perennial laughingstock, win the World Series. The "Miracle Mets" become one of the greatest underdog stories in sports.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== THE GAP ========== -->
+  <div class="section-dark">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2>The Gap: 1969&ndash;1972</h2>
+        <p class="section-subtitle">What happened while Tom was away from Stillwater</p>
+      </div>
+
+      <p class="text-light-80">
+        Between his undergrad degree and his return for the MBA, the world kept moving:
+      </p>
+
+      <div class="event-grid">
+        <div class="event-card" style="background: #222; border-left-color: var(--osu-orange);">
+          <h4 style="color: #fff;">Kent State (1970)</h4>
+          <p style="color: rgba(255,255,255,0.75);">National Guard soldiers kill four students at Kent State University during an anti-war protest. College campuses across America shut down.</p>
+        </div>
+        <div class="event-card" style="background: #222; border-left-color: var(--osu-orange);">
+          <h4 style="color: #fff;">Apollo 13 (1970)</h4>
+          <p style="color: rgba(255,255,255,0.75);">"Houston, we've had a problem." The aborted Moon mission becomes one of NASA's greatest survival stories.</p>
+        </div>
+        <div class="event-card" style="background: #222; border-left-color: var(--osu-orange);">
+          <h4 style="color: #fff;">Pentagon Papers (1971)</h4>
+          <p style="color: rgba(255,255,255,0.75);">The New York Times publishes the Pentagon Papers, revealing government deception about the Vietnam War.</p>
+        </div>
+        <div class="event-card" style="background: #222; border-left-color: var(--osu-orange);">
+          <h4 style="color: #fff;">26th Amendment (1971)</h4>
+          <p style="color: rgba(255,255,255,0.75);">The voting age is lowered from 21 to 18. "Old enough to fight, old enough to vote."</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== ERA 2: MBA ========== -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Era Two: The MBA Years</h2>
+      <p class="section-subtitle">1972&ndash;1974 &mdash; Watergate, oil, and a president's resignation</p>
+    </div>
+
+    <!-- 1972 -->
+    <div class="year-section">
+      <div class="year-header">
+        <h3>1972</h3>
+        <span class="year-context">Tom Returns for MBA</span>
+      </div>
+      <div class="event-grid">
+        <div class="event-card">
+          <h4>Nixon Landslide</h4>
+          <p>Richard Nixon wins re-election in one of the largest landslides in history, carrying 49 of 50 states. Tom's Young Republican roots would have made this a satisfying November.</p>
+        </div>
+        <div class="event-card">
+          <h4>Watergate Break-In</h4>
+          <p>Five men are arrested breaking into the DNC headquarters at the Watergate complex (June 17). It seems like a minor story. It will become the biggest political scandal in American history.</p>
+        </div>
+        <div class="event-card">
+          <h4>Munich Olympics Massacre</h4>
+          <p>11 Israeli athletes are taken hostage and killed by Palestinian terrorists at the Munich Olympics. Hank Iba's 1972 basketball controversy happens at these same Games.</p>
+        </div>
+        <div class="event-card">
+          <h4>Title IX</h4>
+          <p>Title IX is signed into law, prohibiting sex-based discrimination in education. It will transform women's sports in America.</p>
+        </div>
+        <div class="event-card">
+          <h4>M*A*S*H Premieres</h4>
+          <p>M*A*S*H debuts on CBS. It will run for 11 seasons and its finale will draw 105.9 million viewers &mdash; still a record.</p>
+        </div>
+        <div class="event-card">
+          <h4>The Godfather</h4>
+          <p>Francis Ford Coppola's The Godfather is released and becomes the highest-grossing film of the year. An offer you can't refuse.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1973 -->
+    <div class="year-section">
+      <div class="year-header">
+        <h3>1973</h3>
+        <span class="year-context">Tom's Second MBA Year</span>
+      </div>
+
+      <div class="event-spotlight">
+        <h4>Watergate Unravels</h4>
+        <p>
+          The Watergate hearings dominate television all summer. Senate hearings are broadcast live.
+          John Dean testifies. Alexander Butterfield reveals the White House taping system.
+          The Saturday Night Massacre. Nixon declares "I am not a crook." The walls are closing in.
+          For a Young Republican, this was agonizing to watch.
+        </p>
+      </div>
+
+      <div class="event-grid">
+        <div class="event-card">
+          <h4>Vietnam War Ends</h4>
+          <p>The Paris Peace Accords are signed (January 27). American troops withdraw from Vietnam. 58,220 Americans died. The longest war in U.S. history (at that time) is over.</p>
+        </div>
+        <div class="event-card">
+          <h4>Roe v. Wade</h4>
+          <p>The Supreme Court rules 7&ndash;2 in Roe v. Wade, establishing a constitutional right to abortion. One of the most consequential Court decisions of the century.</p>
+        </div>
+        <div class="event-card">
+          <h4>Oil Crisis</h4>
+          <p>OPEC declares an oil embargo against the U.S. Gas prices surge. Lines at gas stations stretch for blocks. Speed limits drop to 55 mph. The energy crisis reshapes daily life.</p>
+        </div>
+        <div class="event-card">
+          <h4>Secretariat</h4>
+          <p>Secretariat wins the Triple Crown, taking the Belmont Stakes by 31 lengths &mdash; still the widest margin in race history. Maybe the greatest athletic performance of the decade.</p>
+        </div>
+        <div class="event-card">
+          <h4>Billie Jean King</h4>
+          <p>Billie Jean King defeats Bobby Riggs in the "Battle of the Sexes" tennis match at the Houston Astrodome. 90 million people watch.</p>
+        </div>
+        <div class="event-card">
+          <h4>The Exorcist</h4>
+          <p>The Exorcist is released and terrifies audiences. People faint in theaters. The highest-grossing horror film ever at the time.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1974 -->
+    <div class="year-section" style="margin-bottom: 0;">
+      <div class="year-header">
+        <h3>1974</h3>
+        <span class="year-context">Tom Earns His MBA</span>
+      </div>
+
+      <div class="event-spotlight">
+        <h4>Nixon Resigns</h4>
+        <p>
+          On August 9, 1974, Richard Nixon becomes the first U.S. president to resign from office.
+          Gerald Ford takes the oath of office and tells the nation: "Our long national nightmare is over."
+          Tom earned his MBA the same year. The president Tom's Young Republicans had championed
+          left the White House in disgrace.
+        </p>
+      </div>
+
+      <div class="event-grid">
+        <div class="event-card">
+          <h4>Gerald Ford Pardons Nixon</h4>
+          <p>President Ford pardons Nixon on September 8, one month after taking office. The decision is deeply controversial and likely costs Ford the 1976 election.</p>
+        </div>
+        <div class="event-card">
+          <h4>Hank Aaron</h4>
+          <p>Hank Aaron hits home run #715 on April 8, breaking Babe Ruth's all-time record. He did it while receiving death threats and racist hate mail.</p>
+        </div>
+        <div class="event-card">
+          <h4>Rumble in the Jungle</h4>
+          <p>Muhammad Ali knocks out George Foreman in the 8th round in Kinshasa, Zaire. The "rope-a-dope." One of the greatest sporting events of the century.</p>
+        </div>
+        <div class="event-card">
+          <h4>The Streak</h4>
+          <p>Streaking sweeps college campuses across America. Ray Stevens' "The Streak" hits #1. Tom watched the streakers run down Washington Street in Stillwater.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTINUE ========== -->
+  <div class="section-orange">
+    <div class="section-inner text-center">
+      <h2>The Soundtrack of Your College Years</h2>
+      <p style="max-width: 650px; margin: 0 auto 1.5rem;">
+        From the Beatles to Led Zeppelin, from The Graduate to The Godfather &mdash;
+        the music, movies, and culture that defined your time at OSU.
+      </p>
+      <a href="pop-culture.html" class="cta-btn cta-btn-white">Pop Culture &rarr;</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>
+      Built with <span class="footer-heart">&hearts;</span> for <strong>Tom Shank</strong>
+      &mdash; Proud Oklahoma State Cowboy, Class of 1969 &amp; 1974
+    </p>
+    <p style="margin-top: 0.5rem; font-size: 0.75rem;">
+      Go Pokes. &bull; America's Brightest Orange &bull; Stillwater, Oklahoma
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

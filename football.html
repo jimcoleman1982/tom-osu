@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cowboys Football — Tom Shank's OSU Time Capsule</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .coach-card {
+      background: #181818;
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+      border-left: 5px solid var(--osu-orange);
+      margin-bottom: 1.5rem;
+    }
+    .coach-card h3 { color: #fff; margin-bottom: 0.25rem; }
+    .coach-card .coach-subtitle {
+      color: var(--osu-orange);
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-size: 0.85rem;
+      margin-bottom: 0.75rem;
+    }
+    .coach-card p { color: rgba(255,255,255,0.8); }
+    .player-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .player-card {
+      background: #fff;
+      border-radius: var(--radius-sm);
+      padding: 1.25rem;
+      border-top: 3px solid var(--osu-orange);
+    }
+    .player-card h4 { font-size: 1rem; margin-bottom: 0.15rem; }
+    .player-card .player-pos {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.8rem;
+      color: var(--osu-orange);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.5rem;
+    }
+    .player-card p { font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0; }
+    .bedlam-item {
+      padding: 1rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.15);
+    }
+    .bedlam-item:last-child { border-bottom: none; }
+    .bedlam-item h4 { color: var(--osu-orange); margin-bottom: 0.25rem; }
+    .bedlam-item .bedlam-score {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+    .bedlam-win { color: #4CAF50; }
+    .bedlam-loss { color: #e57373; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Tom's OSU Time Capsule</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="basketball.html">Basketball</a></li>
+        <li><a href="hank-iba.html">Hank Iba</a></li>
+        <li><a href="wrestling.html">Wrestling</a></li>
+        <li><a href="football.html">Football</a></li>
+        <li><a href="stillwater.html">Stillwater</a></li>
+        <li><a href="world-events.html">World Events</a></li>
+        <li><a href="pop-culture.html">Pop Culture</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="pre-title">Fall Saturdays at Lewis Field</p>
+      <h1>Cowboys <span class="orange">Football</span></h1>
+      <p class="subtitle">Back-to-back Bedlam wins, a Fiesta Bowl, and Lewis Field on game day</p>
+    </div>
+  </header>
+
+  <!-- ========== OVERVIEW ========== -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Cowboy Football in Two Eras</h2>
+      <p class="section-subtitle">1965&ndash;1969 and 1972&ndash;1974</p>
+    </div>
+
+    <p>
+      Tom's football years at OSU spanned two different eras. During his undergrad years (1965&ndash;1969),
+      the Cowboys played under Phil Cutchin and Floyd Gass &mdash; and pulled off two of the most
+      celebrated Bedlam wins in school history. When he returned for his MBA (1972&ndash;1974),
+      a new era was dawning under Dave Smith and Jim Stanley &mdash; culminating in OSU's first
+      bowl game in 16 years.
+    </p>
+
+    <div class="stats-row mt-3">
+      <div class="stat-item">
+        <div class="stat-number">37</div>
+        <div class="stat-label">Combined Wins</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">2</div>
+        <div class="stat-label">Bedlam Wins</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">1</div>
+        <div class="stat-label">Fiesta Bowl Win</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">3</div>
+        <div class="stat-label">Future NFL Stars</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COACHES ========== -->
+  <div class="section-dark">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2>The Coaches</h2>
+        <p class="section-subtitle">Four head coaches across Tom's two stints</p>
+      </div>
+
+      <div class="coach-card">
+        <h3>Phil Cutchin</h3>
+        <div class="coach-subtitle">Head Coach &bull; 1963&ndash;1968 &bull; Record: 19&ndash;38&ndash;2</div>
+        <p>
+          Former assistant under Bear Bryant at Alabama. Cutchin never had a winning season at OSU, but he
+          delivered something unforgettable: <strong>back-to-back Bedlam wins in 1965 and 1966</strong> &mdash;
+          the first time OSU had beaten OU in 19 years. Those two games alone made his tenure legendary for
+          the fans who were there. Tom was there.
+        </p>
+      </div>
+
+      <div class="coach-card">
+        <h3>Floyd Gass</h3>
+        <div class="coach-subtitle">Head Coach &bull; 1969&ndash;1971 &bull; Record: 13&ndash;18&ndash;1</div>
+        <p>
+          An OSU alumnus who played both football and basketball at Oklahoma State. Named Big 8 Coach of
+          the Year in 1969 after going 5&ndash;5. Tom's senior year season. Gass was a Cowboy coaching Cowboys.
+        </p>
+      </div>
+
+      <div class="coach-card">
+        <h3>Dave Smith</h3>
+        <div class="coach-subtitle">Head Coach &bull; 1972 &bull; Record: 6&ndash;5</div>
+        <p>
+          One of Bear Bryant's "Junction Boys" at Texas A&amp;M. Delivered OSU's first winning season in
+          nine years, including a stunning upset of #3 Colorado (31&ndash;6 in Stillwater). Then left after
+          one season for SMU. Tom was there for that magical year.
+        </p>
+      </div>
+
+      <div class="coach-card">
+        <h3>Jim Stanley</h3>
+        <div class="coach-subtitle">Head Coach &bull; 1973&ndash;1978 &bull; Record: 35&ndash;31&ndash;2</div>
+        <p>
+          Led OSU to the <strong>1974 Fiesta Bowl</strong> &mdash; the program's first bowl appearance
+          since 1958. A 16&ndash;6 win over BYU. Tom was a second-year MBA student when the bowl invitation
+          came. Stanley later led OSU to a 9&ndash;3 season in 1976 and a share of the Big 8 title.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== BEDLAM ========== -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Bedlam</h2>
+      <p class="section-subtitle">The games you remember most</p>
+    </div>
+
+    <h3>The 1965 Win: OSU 17, OU 16</h3>
+    <p>
+      This was the biggest win of Tom's undergrad years. Oklahoma had won <strong>19 straight Bedlam
+      games</strong> dating back to 1946. Nobody at OSU under the age of 40 had ever seen the Cowboys
+      beat the Sooners. Then Charlie Durkee kicked a 35-yard field goal with 1:41 remaining. The play
+      before it: Lynn Chadwick made a juggling catch on 3rd-and-17 at the OU 26 to keep the drive alive.
+      Walt Garrison ran for 76 yards and a touchdown.
+    </p>
+    <p style="font-weight: 600; color: var(--osu-orange-dark);">
+      Classes at OSU were canceled the following Monday because of the celebration.
+    </p>
+
+    <h3 class="mt-3">The 1966 Win: OSU 15, OU 14</h3>
+    <p>
+      Back-to-back. OU scored a late touchdown to pull within one point and went for the two-point
+      conversion to win. Charlie Trimble and Willard Nahrgang stopped Ron Shotts at the 2-yard line.
+      Game over. The same year the Bedlam Bell clapper trophy tradition was established. Tom was a sophomore.
+    </p>
+
+    <h3 class="mt-3">The 1969 Heartbreaker: OU 28, OSU 27</h3>
+    <p>
+      Tom's senior year. OU's Steve Owens carried 55 times for 261 yards (then an NCAA record) to secure
+      his Heisman Trophy campaign. But OSU nearly pulled it off. Albert Qualls sacked OSU QB Bob Cutburth
+      on a late two-point conversion attempt to preserve OU's one-point win. A game that got away.
+    </p>
+  </section>
+
+  <!-- ========== BEDLAM SCORES (MBA ERA) ========== -->
+  <div class="section-dark">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2>Bedlam: The MBA Years</h2>
+        <p class="section-subtitle">1972&ndash;1974: OU had installed the wishbone</p>
+      </div>
+
+      <p class="text-light-80">
+        When Tom returned in 1972, Oklahoma was a different animal. Barry Switzer had installed the
+        wishbone offense, and the Sooners were on an absolute tear. Between 1971 and 1975, OU went
+        undefeated in Big 8 play. The Bedlam games during Tom's MBA years were all OU blowouts &mdash;
+        but the Cowboys kept showing up.
+      </p>
+
+      <div class="bedlam-item">
+        <h4>1972 Bedlam</h4>
+        <div class="bedlam-score bedlam-loss">#3 OU 38, #20 OSU 15</div>
+        <p class="text-light-70">OSU was ranked for the first time in years, but outmatched by Switzer's Sooners.</p>
+      </div>
+      <div class="bedlam-item">
+        <h4>1973 Bedlam</h4>
+        <div class="bedlam-score bedlam-loss">#2 OU 45, OSU 18</div>
+        <p class="text-light-70">OU was on NCAA probation, undefeated, and unstoppable.</p>
+      </div>
+      <div class="bedlam-item">
+        <h4>1974 Bedlam</h4>
+        <div class="bedlam-score bedlam-loss">#1 OU 44, OSU 13</div>
+        <p class="text-light-70">OU was the #1 team in the country and on probation again. The Sooners won the AP national title.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== PLAYERS ========== -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Players to Remember</h2>
+      <p class="section-subtitle">Cowboys who went on to do extraordinary things</p>
+    </div>
+
+    <div class="player-grid">
+      <div class="player-card">
+        <h4>Walt Garrison</h4>
+        <div class="player-pos">Running Back &bull; 1962&ndash;1965</div>
+        <p>Led the Big 8 in rushing as a junior, beating out Gale Sayers. Scored the TD in the historic 1965 Bedlam win. Played 9 NFL seasons with the Dallas Cowboys, winning Super Bowl VI. Also competed on the professional rodeo circuit.</p>
+      </div>
+
+      <div class="player-card">
+        <h4>Jon Kolb</h4>
+        <div class="player-pos">Center/Tackle &bull; 1966&ndash;1968 &bull; All-American</div>
+        <p>All-American in 1968. Drafted by the Pittsburgh Steelers and played 13 seasons, winning four Super Bowls (IX, X, XIII, XIV). Member of the Steelers All-Time Team.</p>
+      </div>
+
+      <div class="player-card">
+        <h4>John Ward</h4>
+        <div class="player-pos">Tackle &bull; 1967&ndash;1969 &bull; Consensus All-American</div>
+        <p>Consensus All-American in 1969 and also an NCAA All-American wrestler. First-round NFL Draft pick (#25) by the Minnesota Vikings in 1970. One of OSU's most versatile athletes.</p>
+      </div>
+
+      <div class="player-card">
+        <h4>Walt Cheatwood</h4>
+        <div class="player-pos">Safety &bull; 1965&ndash;1967 &bull; All-American</div>
+        <p>All-American in 1967 with 127 tackles. 266 career tackles. First-team All-Big Eight as a senior. A hard-hitting safety in the Iba-era tradition of physical play.</p>
+      </div>
+
+      <div class="player-card">
+        <h4>Reuben Gant</h4>
+        <div class="player-pos">Tight End &bull; Early 1970s</div>
+        <p>Key statistical leader in the 1973 season with 447 receiving yards. First-round NFL Draft pick (#18) by the Buffalo Bills in 1974.</p>
+      </div>
+
+      <div class="player-card">
+        <h4>Phil Dokes</h4>
+        <div class="player-pos">Defensive Line &bull; 1974&ndash;1976</div>
+        <p>Defensive player of the game in the 1974 Fiesta Bowl for his hit that knocked out BYU QB Gary Sheide. Two-time All-Big Eight. First-round NFL Draft pick (#12) by the Buffalo Bills.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== THE FIESTA BOWL ========== -->
+  <div class="section-dark">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2>The 1974 Fiesta Bowl</h2>
+        <p class="section-subtitle">December 28, 1974 &mdash; OSU's first bowl game in 16 years</p>
+      </div>
+
+      <p class="text-light-80">
+        Tom, this happened during your second year of MBA studies. The Cowboys earned a trip to the
+        Fiesta Bowl in Tempe, Arizona &mdash; OSU's first postseason appearance since the 1958
+        Bluegrass Bowl. A 16-year drought, broken.
+      </p>
+
+      <div class="stats-row mt-2">
+        <div class="stat-item">
+          <div class="stat-number">16</div>
+          <div class="stat-label">OSU Final Score</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">6</div>
+          <div class="stat-label">BYU Final Score</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">50,879</div>
+          <div class="stat-label">Attendance</div>
+        </div>
+      </div>
+
+      <p class="text-light-80 mt-2">
+        Phil Dokes knocked BYU quarterback Gary Sheide out in the first quarter. Abby Daigle kicked a
+        42-yard field goal. Leonard Thompson threw a 40-yard halfback pass to Gerald Bain with 1:14
+        remaining to seal it. Cowboys win &mdash; and Cowboy football was back.
+      </p>
+    </div>
+  </div>
+
+  <!-- ========== SEASON RECORDS ========== -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Season by Season</h2>
+      <p class="section-subtitle">The records from Tom's years</p>
+    </div>
+
+    <h3>Undergrad Years (1965&ndash;1969)</h3>
+    <div class="table-wrap">
+      <table class="season-table">
+        <thead>
+          <tr><th>Season</th><th>Coach</th><th>Record</th><th>Big 8</th><th>Highlight</th></tr>
+        </thead>
+        <tbody>
+          <tr class="highlight-row"><td>1965</td><td>Cutchin</td><td>3&ndash;7</td><td>2&ndash;5</td><td>Beat OU 17&ndash;16 (ended 19-game streak)</td></tr>
+          <tr class="highlight-row"><td>1966</td><td>Cutchin</td><td>4&ndash;5&ndash;1</td><td>4&ndash;2&ndash;1</td><td>Beat OU 15&ndash;14 (back-to-back!)</td></tr>
+          <tr><td>1967</td><td>Cutchin</td><td>4&ndash;5&ndash;1</td><td>3&ndash;4</td><td></td></tr>
+          <tr><td>1968</td><td>Cutchin</td><td>3&ndash;7</td><td>2&ndash;5</td><td>Cutchin's last season</td></tr>
+          <tr><td>1969</td><td>Gass</td><td>5&ndash;5</td><td>3&ndash;4</td><td>Big 8 Coach of the Year</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="mt-3">MBA Years (1972&ndash;1974)</h3>
+    <div class="table-wrap">
+      <table class="season-table">
+        <thead>
+          <tr><th>Season</th><th>Coach</th><th>Record</th><th>Big 8</th><th>Highlight</th></tr>
+        </thead>
+        <tbody>
+          <tr class="highlight-row"><td>1972</td><td>Smith</td><td>6&ndash;5</td><td>4&ndash;3</td><td>Beat #3 Colorado 31&ndash;6; first winning season in 9 years</td></tr>
+          <tr><td>1973</td><td>Stanley</td><td>5&ndash;4&ndash;2</td><td>2&ndash;3&ndash;2</td><td>Reuben Gant: 447 receiving yards</td></tr>
+          <tr class="highlight-row"><td>1974</td><td>Stanley</td><td>7&ndash;5</td><td>4&ndash;3</td><td>Fiesta Bowl: OSU 16, BYU 6</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ========== LEWIS FIELD ========== -->
+  <div class="section-dark">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2>Lewis Field</h2>
+        <p class="section-subtitle">Where you watched Cowboys football</p>
+      </div>
+
+      <p class="text-light-80">
+        Named for Lowery Laymon Lewis, a beloved dean of veterinary medicine who helped organize early
+        track and football teams at Oklahoma A&amp;M. During Tom's undergrad years, the stadium held
+        around 39,000 fans on natural grass.
+      </p>
+      <p class="text-light-80">
+        Then came the <strong>1971&ndash;1972 renovation</strong> &mdash; right as Tom returned for his MBA.
+        The cinder track was removed, the field was lowered 12 feet, 20 rows of seating were added,
+        and AstroTurf replaced the natural grass. Capacity jumped to approximately 50,000. Tom experienced
+        Lewis Field before and after one of its biggest transformations.
+      </p>
+      <p class="text-light-70" style="font-size: 0.9rem;">
+        The stadium was renamed Boone Pickens Stadium in 2003, but the playing surface is still
+        officially "Lewis Field."
+      </p>
+    </div>
+  </div>
+
+  <!-- ========== CONTINUE ========== -->
+  <div class="section-orange">
+    <div class="section-inner text-center">
+      <h2>Beyond the Field</h2>
+      <p style="max-width: 650px; margin: 0 auto 1.5rem;">
+        The games were just part of it. The real story is what happened off the field &mdash;
+        on The Strip, at Kerr Hall, and along the Cimarron River.
+      </p>
+      <a href="stillwater.html" class="cta-btn cta-btn-white">Stillwater &rarr;</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>
+      Built with <span class="footer-heart">&hearts;</span> for <strong>Tom Shank</strong>
+      &mdash; Proud Oklahoma State Cowboy, Class of 1969 &amp; 1974
+    </p>
+    <p style="margin-top: 0.5rem; font-size: 0.75rem;">
+      Go Pokes. &bull; America's Brightest Orange &bull; Stillwater, Oklahoma
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

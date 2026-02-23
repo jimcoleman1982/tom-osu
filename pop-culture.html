@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pop Culture — Tom Shank's OSU Time Capsule</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .culture-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .culture-item {
+      background: #fff;
+      border-radius: var(--radius-sm);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
+      border-top: 3px solid var(--osu-orange);
+    }
+    .culture-item h4 { font-size: 1rem; margin-bottom: 0.15rem; }
+    .culture-item .culture-year {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.8rem;
+      color: var(--osu-orange);
+      letter-spacing: 0.04em;
+      margin-bottom: 0.5rem;
+    }
+    .culture-item p { font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0; }
+    .fashion-item {
+      background: #222;
+      border-radius: var(--radius-sm);
+      padding: 1.25rem;
+      text-align: center;
+    }
+    .fashion-item .fashion-icon { font-size: 2.5rem; margin-bottom: 0.5rem; }
+    .fashion-item h4 { color: var(--osu-orange); font-size: 0.95rem; margin-bottom: 0.35rem; }
+    .fashion-item p { color: rgba(255,255,255,0.7); font-size: 0.85rem; margin-bottom: 0; }
+    .tech-item {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .tech-item:last-child { border-bottom: none; }
+    .tech-icon {
+      font-size: 2rem;
+      flex-shrink: 0;
+      width: 50px;
+      text-align: center;
+    }
+    .movie-year-group { margin-bottom: 2rem; }
+    .movie-year-group h4 {
+      font-family: 'Oswald', sans-serif;
+      color: var(--osu-orange);
+      font-size: 1.2rem;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--osu-orange);
+    }
+    .movie-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .movie-tag {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 20px;
+      padding: 0.35rem 0.85rem;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.85);
+      white-space: nowrap;
+    }
+    .movie-tag.highlight {
+      background: var(--osu-orange);
+      color: #fff;
+      border-color: var(--osu-orange);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Tom's OSU Time Capsule</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="basketball.html">Basketball</a></li>
+        <li><a href="hank-iba.html">Hank Iba</a></li>
+        <li><a href="wrestling.html">Wrestling</a></li>
+        <li><a href="football.html">Football</a></li>
+        <li><a href="stillwater.html">Stillwater</a></li>
+        <li><a href="world-events.html">World Events</a></li>
+        <li><a href="pop-culture.html">Pop Culture</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="pre-title">The Soundtrack of Your College Years</p>
+      <h1>Pop <span class="orange">Culture</span></h1>
+      <p class="subtitle">The music, movies, TV, fashion, and tech that defined the late '60s and early '70s</p>
+    </div>
+  </header>
+
+  <!-- ========== MUSIC: UNDERGRAD ERA ========== -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Music: 1965&ndash;1969</h2>
+      <p class="section-subtitle">The greatest era in the history of popular music</p>
+    </div>
+
+    <p>
+      Tom arrived at OSU in 1965, the same year the Beatles released Rubber Soul and Bob Dylan
+      went electric at the Newport Folk Festival. Over the next four years, popular music would
+      undergo the most radical transformation in its history. And it all came through vinyl records
+      and AM radio.
+    </p>
+
+    <div class="culture-grid">
+      <div class="culture-item">
+        <h4>The Beatles</h4>
+        <div class="culture-year">Rubber Soul to Abbey Road &bull; 1965&ndash;1969</div>
+        <p>Tom's entire undergrad career mapped perfectly onto the Beatles' creative peak. Rubber Soul, Revolver, Sgt. Pepper's, The White Album, Abbey Road. The greatest run in music history.</p>
+      </div>
+      <div class="culture-item">
+        <h4>The Rolling Stones</h4>
+        <div class="culture-year">"Satisfaction" to "Gimme Shelter"</div>
+        <p>The anti-Beatles. Raw, dangerous, and brilliant. "(I Can't Get No) Satisfaction" was the anthem of 1965. "Gimme Shelter" closed out the decade in 1969.</p>
+      </div>
+      <div class="culture-item">
+        <h4>Bob Dylan</h4>
+        <div class="culture-year">Highway 61 Revisited &bull; 1965</div>
+        <p>Dylan went electric in 1965 and changed everything. "Like a Rolling Stone" topped the charts. The folk purists booed. History sided with Dylan.</p>
+      </div>
+      <div class="culture-item">
+        <h4>Jimi Hendrix</h4>
+        <div class="culture-year">Are You Experienced &bull; 1967</div>
+        <p>Hendrix arrived like a comet in 1967. Set his guitar on fire at Monterey Pop. Closed Woodstock with a legendary Star-Spangled Banner. Died in 1970 at 27.</p>
+      </div>
+      <div class="culture-item">
+        <h4>Motown</h4>
+        <div class="culture-year">The Sound of Young America</div>
+        <p>The Supremes, The Temptations, The Four Tops, Marvin Gaye, Stevie Wonder. Motown was the sound of the 1960s &mdash; crossing racial boundaries through pure musical joy.</p>
+      </div>
+      <div class="culture-item">
+        <h4>The Doors</h4>
+        <div class="culture-year">"Light My Fire" &bull; 1967</div>
+        <p>Jim Morrison and The Doors brought poetry, darkness, and danger to rock and roll. "Light My Fire" was the #1 song of the summer of 1967.</p>
+      </div>
+    </div>
+
+    <div class="callout mt-3">
+      <h3>Woodstock &mdash; August 1969</h3>
+      <p>
+        400,000 people. Three days of peace and music on a farm in Bethel, New York. Tom had just
+        graduated from OSU when Woodstock happened. Hendrix, Joplin, The Who, Santana, Crosby Stills
+        Nash &amp; Young. The defining cultural moment of a generation.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== MUSIC: MBA ERA ========== -->
+  <div class="section-dark">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2>Music: 1972&ndash;1974</h2>
+        <p class="section-subtitle">The FM radio revolution and the rise of album rock</p>
+      </div>
+
+      <p class="text-light-80">
+        When Tom returned for his MBA, the musical landscape had shifted. The idealism of the '60s
+        had given way to something heavier, more introspective, and more musically ambitious. FM radio
+        had replaced AM as the home of rock music, and albums &mdash; not singles &mdash; were the
+        primary art form.
+      </p>
+
+      <div class="culture-grid">
+        <div class="culture-item" style="background: #222; border-top-color: var(--osu-orange);">
+          <h4 style="color: #fff;">Led Zeppelin</h4>
+          <div class="culture-year">Led Zeppelin IV &bull; Houses of the Holy</div>
+          <p style="color: rgba(255,255,255,0.75);">The biggest band of the early '70s. "Stairway to Heaven" became the most requested song in radio history despite never being released as a single.</p>
+        </div>
+        <div class="culture-item" style="background: #222; border-top-color: var(--osu-orange);">
+          <h4 style="color: #fff;">Pink Floyd</h4>
+          <div class="culture-year">The Dark Side of the Moon &bull; 1973</div>
+          <p style="color: rgba(255,255,255,0.75);">Released March 1973 during Tom's MBA. Spent 937 weeks on the Billboard chart. One of the best-selling albums in history.</p>
+        </div>
+        <div class="culture-item" style="background: #222; border-top-color: var(--osu-orange);">
+          <h4 style="color: #fff;">Elton John</h4>
+          <div class="culture-year">"Crocodile Rock" &bull; "Bennie and the Jets"</div>
+          <p style="color: rgba(255,255,255,0.75);">Elton John dominated the early '70s with flamboyant performances and irresistible songs. "Goodbye Yellow Brick Road" (1973) was a masterpiece.</p>
+        </div>
+        <div class="culture-item" style="background: #222; border-top-color: var(--osu-orange);">
+          <h4 style="color: #fff;">Stevie Wonder</h4>
+          <div class="culture-year">Talking Book &bull; Innervisions &bull; Fulfillingness</div>
+          <p style="color: rgba(255,255,255,0.75);">Three consecutive masterpieces from 1972&ndash;1974. "Superstition," "Higher Ground," "You Are the Sunshine of My Life." The greatest creative run in soul music.</p>
+        </div>
+        <div class="culture-item" style="background: #222; border-top-color: var(--osu-orange);">
+          <h4 style="color: #fff;">Eagles</h4>
+          <div class="culture-year">"Take It Easy" &bull; "Desperado" &bull; 1972&ndash;1973</div>
+          <p style="color: rgba(255,255,255,0.75);">The Eagles emerged in 1972 with "Take It Easy" and defined the laid-back California sound. They'd become one of the best-selling bands of all time.</p>
+        </div>
+        <div class="culture-item" style="background: #222; border-top-color: var(--osu-orange);">
+          <h4 style="color: #fff;">Carole King</h4>
+          <div class="culture-year">Tapestry &bull; 1971</div>
+          <p style="color: rgba(255,255,255,0.75);">Tapestry spent 15 consecutive weeks at #1 and stayed on the charts for over six years. "It's Too Late" and "You've Got a Friend" became standards.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== MOVIES ========== -->
+  <div class="section-dark" style="background: #111;">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2>Movies by Year</h2>
+        <p class="section-subtitle">The films Tom saw in theaters</p>
+      </div>
+
+      <div class="movie-year-group">
+        <h4>1965 &mdash; Tom's Freshman Year</h4>
+        <div class="movie-list">
+          <span class="movie-tag highlight">The Sound of Music</span>
+          <span class="movie-tag">Doctor Zhivago</span>
+          <span class="movie-tag">Thunderball</span>
+          <span class="movie-tag">A Thousand Clowns</span>
+          <span class="movie-tag">Cat Ballou</span>
+        </div>
+      </div>
+
+      <div class="movie-year-group">
+        <h4>1966</h4>
+        <div class="movie-list">
+          <span class="movie-tag highlight">The Good, the Bad and the Ugly</span>
+          <span class="movie-tag">Who's Afraid of Virginia Woolf?</span>
+          <span class="movie-tag">A Man for All Seasons</span>
+          <span class="movie-tag">Fantastic Voyage</span>
+        </div>
+      </div>
+
+      <div class="movie-year-group">
+        <h4>1967</h4>
+        <div class="movie-list">
+          <span class="movie-tag highlight">The Graduate</span>
+          <span class="movie-tag highlight">Bonnie and Clyde</span>
+          <span class="movie-tag highlight">Cool Hand Luke</span>
+          <span class="movie-tag">The Dirty Dozen</span>
+          <span class="movie-tag">In the Heat of the Night</span>
+          <span class="movie-tag">Guess Who's Coming to Dinner</span>
+        </div>
+      </div>
+
+      <div class="movie-year-group">
+        <h4>1968 &mdash; Tom's Senior Year</h4>
+        <div class="movie-list">
+          <span class="movie-tag highlight">2001: A Space Odyssey</span>
+          <span class="movie-tag highlight">Planet of the Apes</span>
+          <span class="movie-tag">Bullitt</span>
+          <span class="movie-tag">Rosemary's Baby</span>
+          <span class="movie-tag">The Odd Couple</span>
+          <span class="movie-tag">Night of the Living Dead</span>
+        </div>
+      </div>
+
+      <div class="movie-year-group">
+        <h4>1969 &mdash; Tom Graduates</h4>
+        <div class="movie-list">
+          <span class="movie-tag highlight">Butch Cassidy and the Sundance Kid</span>
+          <span class="movie-tag highlight">Easy Rider</span>
+          <span class="movie-tag">Midnight Cowboy</span>
+          <span class="movie-tag">True Grit</span>
+          <span class="movie-tag">The Wild Bunch</span>
+        </div>
+      </div>
+
+      <div class="movie-year-group">
+        <h4>1972 &mdash; Tom Returns for MBA</h4>
+        <div class="movie-list">
+          <span class="movie-tag highlight">The Godfather</span>
+          <span class="movie-tag">Deliverance</span>
+          <span class="movie-tag">Cabaret</span>
+          <span class="movie-tag">The Poseidon Adventure</span>
+          <span class="movie-tag">Jeremiah Johnson</span>
+        </div>
+      </div>
+
+      <div class="movie-year-group">
+        <h4>1973</h4>
+        <div class="movie-list">
+          <span class="movie-tag highlight">The Sting</span>
+          <span class="movie-tag highlight">American Graffiti</span>
+          <span class="movie-tag">The Exorcist</span>
+          <span class="movie-tag">The Way We Were</span>
+          <span class="movie-tag">Serpico</span>
+          <span class="movie-tag">Enter the Dragon</span>
+        </div>
+      </div>
+
+      <div class="movie-year-group" style="margin-bottom: 0;">
+        <h4>1974 &mdash; Tom Earns His MBA</h4>
+        <div class="movie-list">
+          <span class="movie-tag highlight">The Godfather Part II</span>
+          <span class="movie-tag highlight">Blazing Saddles</span>
+          <span class="movie-tag">Chinatown</span>
+          <span class="movie-tag">The Conversation</span>
+          <span class="movie-tag">Young Frankenstein</span>
+          <span class="movie-tag">The Towering Inferno</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== TELEVISION ========== -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Television</h2>
+      <p class="section-subtitle">What was on the TV in Tom's dorm room</p>
+    </div>
+
+    <div class="culture-grid">
+      <div class="culture-item">
+        <h4>Bonanza</h4>
+        <div class="culture-year">1959&ndash;1973 &bull; Aired through both of Tom's stints</div>
+        <p>The Cartwright family on the Ponderosa ranch. Bonanza was the #1 show in America for three straight years (1964&ndash;1967) during Tom's undergrad.</p>
+      </div>
+      <div class="culture-item">
+        <h4>Star Trek</h4>
+        <div class="culture-year">Premiered 1966 &bull; Tom's Sophomore Year</div>
+        <p>Star Trek debuted during Tom's sophomore year. It lasted only three seasons but became the most influential science fiction show ever made.</p>
+      </div>
+      <div class="culture-item">
+        <h4>The Ed Sullivan Show</h4>
+        <div class="culture-year">1948&ndash;1971</div>
+        <p>Still the biggest variety show on television. Sullivan introduced America to the Beatles, the Rolling Stones, and dozens of other acts. Sunday nights at 8.</p>
+      </div>
+      <div class="culture-item">
+        <h4>Laugh-In</h4>
+        <div class="culture-year">1968&ndash;1973</div>
+        <p>Fast-paced, irreverent, and groundbreaking comedy. Nixon appeared on it during the 1968 campaign saying "Sock it to me?" It was appointment television.</p>
+      </div>
+      <div class="culture-item">
+        <h4>All in the Family</h4>
+        <div class="culture-year">Premiered 1971 &bull; Tom's MBA era</div>
+        <p>Archie Bunker became the most controversial character on television. The show tackled racism, politics, and social change. #1 in the ratings for five straight years.</p>
+      </div>
+      <div class="culture-item">
+        <h4>M*A*S*H</h4>
+        <div class="culture-year">Premiered 1972 &bull; Tom's first MBA year</div>
+        <p>Set in the Korean War, everyone knew it was really about Vietnam. Alan Alda as Hawkeye Pierce became one of the most beloved characters in TV history.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FASHION ========== -->
+  <div class="section-dark">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2>Fashion</h2>
+        <p class="section-subtitle">What people wore on campus in the '60s and '70s</p>
+      </div>
+
+      <p class="text-light-80" style="margin-bottom: 1.5rem;">
+        Fashion in Tom's era was a collision of two worlds: the clean-cut, preppy look of the early '60s
+        and the counterculture explosion that followed. Tom was in Young Republicans, which probably
+        means he leaned more clean-cut &mdash; but the culture around him was changing fast.
+      </p>
+
+      <div class="culture-grid">
+        <div class="fashion-item">
+          <div class="fashion-icon">&#128084;</div>
+          <h4>The Ivy League Look</h4>
+          <p>Button-down collars, chinos, penny loafers, crew cuts. The early-to-mid '60s campus uniform. Clean, conservative, professional.</p>
+        </div>
+        <div class="fashion-item">
+          <div class="fashion-icon">&#128086;</div>
+          <h4>Bell Bottoms</h4>
+          <p>By the late '60s, bell bottoms went from counterculture to mainstream. Flared from the knee down. By the '70s, everyone wore them.</p>
+        </div>
+        <div class="fashion-item">
+          <div class="fashion-icon">&#127928;</div>
+          <h4>Tie-Dye</h4>
+          <p>The symbol of the counterculture. Swirling colors on cotton t-shirts. DIY fashion at its most expressive.</p>
+        </div>
+        <div class="fashion-item">
+          <div class="fashion-icon">&#128087;</div>
+          <h4>Miniskirts</h4>
+          <p>Mary Quant popularized the miniskirt in 1965. By 1967, hemlines on campus had risen dramatically. A cultural revolution in clothing.</p>
+        </div>
+        <div class="fashion-item">
+          <div class="fashion-icon">&#129509;</div>
+          <h4>Leisure Suits</h4>
+          <p>By Tom's MBA years, the leisure suit was emerging. Polyester. Wide lapels. Earth tones. It seemed like a good idea at the time.</p>
+        </div>
+        <div class="fashion-item">
+          <div class="fashion-icon">&#128135;</div>
+          <h4>Long Hair</h4>
+          <p>The defining style statement of the era. From the Beatles' mop tops to hippie-length locks. Men's hair got longer every year from 1965 to 1974.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== TECH ========== -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Tech in the Dorms</h2>
+      <p class="section-subtitle">No internet. No cell phones. No calculators (at first).</p>
+    </div>
+
+    <p>
+      When Tom arrived at OSU in 1965, the technology landscape was completely analog. No personal
+      computers. No email. No texting. Research meant going to the library. Calculations meant
+      a slide rule. Communication meant the telephone or walking to someone's room.
+    </p>
+
+    <div class="tech-item">
+      <div class="tech-icon">&#127926;</div>
+      <div>
+        <h4>Vinyl Records &amp; AM Radio</h4>
+        <p>The turntable was the center of dorm room entertainment. 33 RPM LPs for albums, 45 RPM singles for hit songs. AM radio was where you heard new music. FM radio was just emerging in the late '60s and became dominant by Tom's MBA years.</p>
+      </div>
+    </div>
+
+    <div class="tech-item">
+      <div class="tech-icon">&#128222;</div>
+      <div>
+        <h4>The Rotary Phone</h4>
+        <p>If you wanted to call someone, you used a rotary dial phone. Long distance cost money. You kept calls short. There was no voicemail &mdash; if nobody answered, you tried again later.</p>
+      </div>
+    </div>
+
+    <div class="tech-item">
+      <div class="tech-icon">&#128250;</div>
+      <div>
+        <h4>Black-and-White to Color TV</h4>
+        <p>In 1965, most dorm TVs were black and white. By 1969, color television had become mainstream. Tom's time at OSU spanned this transition. Watching the Moon landing in color was a revelation.</p>
+      </div>
+    </div>
+
+    <div class="tech-item">
+      <div class="tech-icon">&#128209;</div>
+      <div>
+        <h4>Typewriters &amp; Carbon Paper</h4>
+        <p>Every paper, every report, every thesis was typed on a manual typewriter. Mistakes meant correction fluid (White-Out) or starting over. Carbon paper created copies. There was no "save" button.</p>
+      </div>
+    </div>
+
+    <div class="tech-item">
+      <div class="tech-icon">&#128208;</div>
+      <div>
+        <h4>Slide Rules to Calculators</h4>
+        <p>When Tom started in 1965, engineering and business students used slide rules. By the time he returned for his MBA in 1972, the first pocket calculators were appearing &mdash; and they cost over $300 (about $2,200 in today's money).</p>
+      </div>
+    </div>
+
+    <div class="tech-item">
+      <div class="tech-icon">&#128218;</div>
+      <div>
+        <h4>The Library Card Catalog</h4>
+        <p>Before search engines, there was the card catalog at Edmon Low Library. Thousands of index cards in wooden drawers. You looked up a topic, found a Dewey Decimal number, and went to the stacks. Research was physical labor.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CLOSING ========== -->
+  <div class="section-orange">
+    <div class="section-inner text-center">
+      <h2>That Was Your Era, Tom.</h2>
+      <p style="max-width: 650px; margin: 0 auto 1.5rem;">
+        From the Beatles to Led Zeppelin, from The Graduate to The Godfather, from rotary phones
+        to pocket calculators &mdash; the late 1960s and early 1970s were unlike anything before
+        or since. You lived them in Stillwater, Oklahoma, as a Cowboy. And now you can revisit them anytime.
+      </p>
+      <a href="index.html" class="cta-btn cta-btn-white">Back to Home &rarr;</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>
+      Built with <span class="footer-heart">&hearts;</span> for <strong>Tom Shank</strong>
+      &mdash; Proud Oklahoma State Cowboy, Class of 1969 &amp; 1974
+    </p>
+    <p style="margin-top: 0.5rem; font-size: 0.75rem;">
+      Go Pokes. &bull; America's Brightest Orange &bull; Stillwater, Oklahoma
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
