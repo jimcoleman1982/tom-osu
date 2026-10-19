@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Genesis Family Tree</title>
+  <meta name="description" content="An interactive, zoomable family tree of the Book of Genesis, from Adam and Eve to the grandsons of Jacob, with a short biography for every person.">
+  <meta property="og:title" content="Genesis Family Tree">
+  <meta property="og:description" content="Explore every generation of Genesis, from Adam and Eve to the twelve tribes, on one zoomable board. Click any name for their story.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f3ede1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14110d" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b8892b'/%3E%3Cpath d='M32 12v40M32 30l-12 10M32 30l12 10M32 22l-8 6M32 22l8 6' stroke='%23fffaf0' stroke-width='4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>The Family of Genesis</h1>
+      <p class="sub" id="stats">From Adam and Eve to the sons of Jacob</p>
+    </div>
+    <div class="search" role="search">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="search" type="search" placeholder="Find a person…  ( / )" autocomplete="off" spellcheck="false" aria-label="Find a person" aria-controls="results" aria-expanded="false">
+      <ul id="results" class="results" role="listbox" hidden></ul>
+    </div>
+    <div class="controls" role="toolbar" aria-label="Board controls">
+      <button class="btn" id="zoom-out" title="Zoom out (−)" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+      <span class="zoom-level" id="zoom-level" aria-live="polite">100%</span>
+      <button class="btn" id="zoom-in" title="Zoom in (+)" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+      <button class="btn text" id="fit" title="See the whole tree (0)">Whole tree</button>
+      <button class="btn text" id="home" title="Go to Adam and Eve">Adam &amp; Eve</button>
+      <button class="btn" id="theme" title="Toggle light / dark" aria-label="Toggle light or dark theme"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+    </div>
+  </header>
+
+  <main id="viewport" class="viewport" tabindex="-1" aria-label="Family tree board">
+    <div id="world" class="world">
+      <svg id="links" class="links" aria-hidden="true"></svg>
+      <div id="cards" class="cards"></div>
+    </div>
+  </main>
+
+  <div id="rail" class="rail" aria-hidden="true"></div>
+
+  <aside class="legend" id="legend">
+    <button class="legend-toggle" id="legend-toggle" aria-expanded="true" aria-controls="legend-body">
+      <span>Legend</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
+    </button>
+    <div class="legend-body" id="legend-body">
+      <ul class="legend-list" id="legend-list"></ul>
+      <div class="legend-extra">
+        <div class="legend-row"><span class="key key-line"></span>Line from Adam to Judah's grandson Hezron, the ancestry traced in Luke 3 and Matthew 1</div>
+        <div class="legend-row"><span class="key key-ghost"></span>A woman shown in her father's family and beside her husband; click to jump</div>
+        <label class="legend-row toggle"><input type="checkbox" id="show-links" checked> Show marriage links between families</label>
+      </div>
+    </div>
+  </aside>
+
+  <canvas id="minimap" class="minimap" width="240" height="120" aria-label="Overview map. Click to move there."></canvas>
+
+  <div class="hint" id="hint" role="note">
+    <strong>Drag</strong> or <strong>scroll</strong> to move &middot; <strong>Pinch</strong> or <strong>Ctrl + scroll</strong> to zoom &middot; <strong>Click a name</strong> to read their story
+  </div>
+
+  <script src="data/people.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
